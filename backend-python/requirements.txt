@@ -1,0 +1,70 @@
+# SnapEye AI Backend Requirements
+
+# Web Framework
+fastapi==0.115.14
+uvicorn[standard]==0.27.0
+python-multipart==0.0.9
+
+# Deepgram (Real-time Transcription)
+deepgram-sdk>=5.0.0
+
+# LLM Providers
+openai>=1.0.0
+anthropic>=0.40.0
+google-generativeai>=0.8.0
+google-genai>=1.0.0
+tiktoken>=0.8.0
+
+# RAG / Vector Database
+# Pinned (not >=) and matched to the "chromadb" server image tag in podman-compose.yml -
+# Chroma's client/server wire protocol is not compatible across major versions.
+chromadb==1.5.9
+
+# OCR: Apple Vision through ocrmac (macOS only). pyobjc 12 dropped Python 3.9.
+ocrmac==1.0.1
+pyobjc-framework-Vision<12
+Pillow>=10.0.0
+
+# Document Processing
+pypdf2>=3.0.0
+python-docx>=1.0.0
+
+# Storage
+aiosqlite>=0.20.0
+
+# Security & Authentication
+# 45 and later send a first handshake message too large for the live connection.
+cryptography>=44,<45
+pyOpenSSL>=25,<25.2
+aiortc==1.13.0
+PyJWT==2.8.0
+python-jose[cryptography]==3.3.0
+
+# Data Validation (>=2.10 required by deepgram-sdk 5+ / chromadb 1.5.9)
+pydantic>=2.10.0,<3
+pydantic-settings>=2.6.0,<3
+
+# WebSocket (google-genai needs >=13,<15.1; deepgram/uvicorn accept that range)
+websockets>=13.0,<15.1
+
+# Configuration
+pyyaml>=6.0
+
+# Utilities
+python-dotenv==1.0.0
+httpx>=0.27.0
+
+# Testing
+pytest==7.4.4
+pytest-asyncio==0.23.3
+pytest-cov==4.1.0
+
+# Code Quality
+black==24.1.1
+flake8==7.0.0
+mypy==1.8.0
+pylint==3.0.3
+
+# Documentation
+mkdocs==1.5.3
+mkdocs-material==9.5.6

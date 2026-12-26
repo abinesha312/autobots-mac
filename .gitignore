@@ -1,0 +1,36 @@
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.moved-aside
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+.swiftpm/
+
+# Keys and local data
+.env
+.env.*
+!.env.example
+*.db
+*.db-*
+*.log
+backend-python/data/
+backend-python/logs/
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Not part of this project's source
+/backend/
+/backups/
+/dist/
+/.signing

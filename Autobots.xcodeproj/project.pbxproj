@@ -1,0 +1,345 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A20000000000000000000000 /* Agent.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000000 /* Agent.swift */; };
+		A20000000000000000000001 /* AgentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000001 /* AgentView.swift */; };
+		A20000000000000000000002 /* AnswerText.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000002 /* AnswerText.swift */; };
+		A20000000000000000000003 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000003 /* AppModel.swift */; };
+		A20000000000000000000004 /* Assistant.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000004 /* Assistant.swift */; };
+		A20000000000000000000006 /* AudioMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000006 /* AudioMonitor.swift */; };
+		A20000000000000000000007 /* AutobotsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000007 /* AutobotsApp.swift */; };
+		A20000000000000000000009 /* CodeColours.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000009 /* CodeColours.swift */; };
+		A2000000000000000000005A /* Saved.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000000000000000000005A /* Saved.swift */; };
+		A2000000000000000000000A /* ComputerControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000000000000000000000A /* ComputerControl.swift */; };
+		A2000000000000000000000B /* Conversation.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000000000000000000000B /* Conversation.swift */; };
+		A2000000000000000000000C /* GlobalHotKeys.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000000000000000000000C /* GlobalHotKeys.swift */; };
+		A2000000000000000000000E /* LiveAnswerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000000000000000000000E /* LiveAnswerService.swift */; };
+		A2000000000000000000000F /* PanelLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000000000000000000000F /* PanelLayout.swift */; };
+		A20000000000000000000010 /* Workflow.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000010 /* Workflow.swift */; };
+		A20000000000000000000011 /* ScriptMatcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000011 /* ScriptMatcher.swift */; };
+		A20000000000000000000012 /* WorkflowTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000012 /* WorkflowTab.swift */; };
+		A200000000000000000000E1 /* EnvironmentTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = B200000000000000000000E1 /* EnvironmentTab.swift */; };
+		A20000000000000000000013 /* SelfTest.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000013 /* SelfTest.swift */; };
+		A20000000000000000000015 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000015 /* SettingsView.swift */; };
+		A20000000000000000000016 /* SideView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000016 /* SideView.swift */; };
+		A20000000000000000000017 /* SideWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000017 /* SideWindow.swift */; };
+		A20000000000000000000018 /* SystemAudioCapture.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000018 /* SystemAudioCapture.swift */; };
+		A20000000000000000000019 /* ToolTray.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000019 /* ToolTray.swift */; };
+		A1000000000000000000000A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000A /* Assets.xcassets */; };
+		A2FFFFFFFFFFFFFFFFFFFFFF /* ScreenOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2FFFFFFFFFFFFFFFFFFFFFF /* ScreenOverlay.swift */; };
+		A2EEEEEEEEEEEEEEEEEEEEEE /* LiveLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2EEEEEEEEEEEEEEEEEEEEEE /* LiveLink.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B20000000000000000000000 /* Agent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Agent.swift; sourceTree = "<group>"; };
+		B20000000000000000000001 /* AgentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentView.swift; sourceTree = "<group>"; };
+		B20000000000000000000002 /* AnswerText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnswerText.swift; sourceTree = "<group>"; };
+		B20000000000000000000003 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		B20000000000000000000004 /* Assistant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Assistant.swift; sourceTree = "<group>"; };
+		B20000000000000000000006 /* AudioMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioMonitor.swift; sourceTree = "<group>"; };
+		B20000000000000000000007 /* AutobotsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AutobotsApp.swift; sourceTree = "<group>"; };
+		B20000000000000000000009 /* CodeColours.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CodeColours.swift; sourceTree = "<group>"; };
+		B2000000000000000000005A /* Saved.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Saved.swift; sourceTree = "<group>"; };
+		B2000000000000000000000A /* ComputerControl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComputerControl.swift; sourceTree = "<group>"; };
+		B2000000000000000000000B /* Conversation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Conversation.swift; sourceTree = "<group>"; };
+		B2000000000000000000000C /* GlobalHotKeys.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlobalHotKeys.swift; sourceTree = "<group>"; };
+		B2000000000000000000000E /* LiveAnswerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveAnswerService.swift; sourceTree = "<group>"; };
+		B2000000000000000000000F /* PanelLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelLayout.swift; sourceTree = "<group>"; };
+		B20000000000000000000010 /* Workflow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Workflow.swift; sourceTree = "<group>"; };
+		B20000000000000000000011 /* ScriptMatcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScriptMatcher.swift; sourceTree = "<group>"; };
+		B20000000000000000000012 /* WorkflowTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkflowTab.swift; sourceTree = "<group>"; };
+		B200000000000000000000E1 /* EnvironmentTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EnvironmentTab.swift; sourceTree = "<group>"; };
+		B20000000000000000000013 /* SelfTest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelfTest.swift; sourceTree = "<group>"; };
+		B20000000000000000000015 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		B20000000000000000000016 /* SideView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SideView.swift; sourceTree = "<group>"; };
+		B20000000000000000000017 /* SideWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SideWindow.swift; sourceTree = "<group>"; };
+		B20000000000000000000018 /* SystemAudioCapture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemAudioCapture.swift; sourceTree = "<group>"; };
+		B20000000000000000000019 /* ToolTray.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolTray.swift; sourceTree = "<group>"; };
+		B1000000000000000000000A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B1000000000000000000000C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B1000000000000000000000D /* Autobots.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Autobots.entitlements; sourceTree = "<group>"; };
+		B1000000000000000000000E /* Autobots.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Autobots.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B2FFFFFFFFFFFFFFFFFFFFFF /* ScreenOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenOverlay.swift; sourceTree = "<group>"; };
+		B2EEEEEEEEEEEEEEEEEEEEEE /* LiveLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveLink.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C10000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D10000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				D10000000000000000000002 /* Autobots */,
+				D10000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D10000000000000000000002 /* Autobots */ = {
+			isa = PBXGroup;
+			children = (
+				B20000000000000000000000 /* Agent.swift */,
+				B20000000000000000000001 /* AgentView.swift */,
+				B20000000000000000000002 /* AnswerText.swift */,
+				B20000000000000000000003 /* AppModel.swift */,
+				B20000000000000000000004 /* Assistant.swift */,
+				B20000000000000000000006 /* AudioMonitor.swift */,
+				B20000000000000000000007 /* AutobotsApp.swift */,
+				B20000000000000000000009 /* CodeColours.swift */,
+				B2000000000000000000005A /* Saved.swift */,
+				B2000000000000000000000A /* ComputerControl.swift */,
+				B2000000000000000000000B /* Conversation.swift */,
+				B2000000000000000000000C /* GlobalHotKeys.swift */,
+				B2000000000000000000000E /* LiveAnswerService.swift */,
+				B2000000000000000000000F /* PanelLayout.swift */,
+				B20000000000000000000010 /* Workflow.swift */,
+				B2EEEEEEEEEEEEEEEEEEEEEE /* LiveLink.swift */,
+				B2FFFFFFFFFFFFFFFFFFFFFF /* ScreenOverlay.swift */,
+				B20000000000000000000011 /* ScriptMatcher.swift */,
+				B20000000000000000000012 /* WorkflowTab.swift */,
+				B200000000000000000000E1 /* EnvironmentTab.swift */,
+				B20000000000000000000013 /* SelfTest.swift */,
+				B20000000000000000000015 /* SettingsView.swift */,
+				B20000000000000000000016 /* SideView.swift */,
+				B20000000000000000000017 /* SideWindow.swift */,
+				B20000000000000000000018 /* SystemAudioCapture.swift */,
+				B20000000000000000000019 /* ToolTray.swift */,
+				B1000000000000000000000A /* Assets.xcassets */,
+				B1000000000000000000000C /* Info.plist */,
+				B1000000000000000000000D /* Autobots.entitlements */,
+			);
+			name = "Autobots";
+			path = "Autobots";
+			sourceTree = "<group>";
+		};
+		D10000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B1000000000000000000000E /* Autobots.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E10000000000000000000001 /* Autobots */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F10000000000000000000003 /* Build configuration list for PBXNativeTarget "Autobots" */;
+			buildPhases = (
+				E10000000000000000000002 /* Sources */,
+				C10000000000000000000001 /* Frameworks */,
+				E10000000000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Autobots;
+			productName = Autobots;
+			productReference = B1000000000000000000000E /* Autobots.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E10000000000000000000004 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					E10000000000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = F10000000000000000000001 /* Build configuration list for PBXProject "Autobots" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D10000000000000000000001;
+			productRefGroup = D10000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E10000000000000000000001 /* Autobots */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E10000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000000000000000000000A /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E10000000000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A20000000000000000000000 /* Agent.swift in Sources */,
+				A20000000000000000000001 /* AgentView.swift in Sources */,
+				A20000000000000000000002 /* AnswerText.swift in Sources */,
+				A20000000000000000000003 /* AppModel.swift in Sources */,
+				A20000000000000000000004 /* Assistant.swift in Sources */,
+				A20000000000000000000006 /* AudioMonitor.swift in Sources */,
+				A20000000000000000000007 /* AutobotsApp.swift in Sources */,
+				A20000000000000000000009 /* CodeColours.swift in Sources */,
+				A2000000000000000000005A /* Saved.swift in Sources */,
+				A2000000000000000000000A /* ComputerControl.swift in Sources */,
+				A2000000000000000000000B /* Conversation.swift in Sources */,
+				A2000000000000000000000C /* GlobalHotKeys.swift in Sources */,
+				A2000000000000000000000E /* LiveAnswerService.swift in Sources */,
+				A2000000000000000000000F /* PanelLayout.swift in Sources */,
+				A20000000000000000000010 /* Workflow.swift in Sources */,
+				A2EEEEEEEEEEEEEEEEEEEEEE /* LiveLink.swift in Sources */,
+				A2FFFFFFFFFFFFFFFFFFFFFF /* ScreenOverlay.swift in Sources */,
+				A20000000000000000000011 /* ScriptMatcher.swift in Sources */,
+				A20000000000000000000012 /* WorkflowTab.swift in Sources */,
+				A200000000000000000000E1 /* EnvironmentTab.swift in Sources */,
+				A20000000000000000000013 /* SelfTest.swift in Sources */,
+				A20000000000000000000015 /* SettingsView.swift in Sources */,
+				A20000000000000000000016 /* SideView.swift in Sources */,
+				A20000000000000000000017 /* SideWindow.swift in Sources */,
+				A20000000000000000000018 /* SystemAudioCapture.swift in Sources */,
+				A20000000000000000000019 /* ToolTray.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		F10000000000000000000004 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F10000000000000000000005 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		F10000000000000000000006 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Autobots/Autobots.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Autobots/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.autobots.mac;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F10000000000000000000007 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Autobots/Autobots.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Autobots/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.autobots.mac;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F10000000000000000000001 /* Build configuration list for PBXProject "Autobots" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F10000000000000000000004 /* Debug */,
+				F10000000000000000000005 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F10000000000000000000003 /* Build configuration list for PBXNativeTarget "Autobots" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F10000000000000000000006 /* Debug */,
+				F10000000000000000000007 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E10000000000000000000004 /* Project object */;
+}
