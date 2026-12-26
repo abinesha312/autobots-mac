@@ -35,6 +35,11 @@ With **Live** on (Settings › Agent), your voice and screen stream to OpenAI's 
 Without it, Claude Sonnet works from pictures taken during a task. Captions and translation: "show captions in Spanish".
 A quick check watches the agent's actions and a careful one looks at anything odd.
 
+## How it fits together
+![Autobots architecture: the Mac app, its local server, the AI services and your Mac](docs/architecture.png)
+
+The coral arrows are the path of a task on the screen. Redraw it with `python docs/architecture.py` (needs Graphviz and `pip install diagrams`).
+
 ## Parts
 | Folder | What |
 |---|---|
