@@ -483,7 +483,7 @@ private struct Dial: View {
         HStack(spacing: 14) {
             Text(name).font(.system(size: 13, weight: .medium)).frame(width: 110, alignment: .leading)
             Color.clear.frame(height: 22).overlay { GeometryReader { track($0.size.width - knob) } }
-            Text("\(amount) \(unit)").font(.system(size: 12)).monospacedDigit().frame(width: 86, alignment: .trailing)
+            Text("\(amount) \(unit)").font(.system(size: 12)).monospacedDigit().lineLimit(1).frame(width: 100, alignment: .trailing)
         }
         .accessibilityRepresentation { Slider(value: slot, in: 0...Double(steps.count - 1), step: 1) { Text(name) } }
     }
