@@ -29,6 +29,25 @@ Then allow the permissions on the **Home** page. The services charge for what yo
 It works without asking, except before paying, before sending, submitting, posting or deleting something you didn't
 ask for, and before a git push. Change this under Settings › Agent › Ask me. It never types passwords.
 
+## Pages
+![Home: talk or type, permissions, project folder](docs/pages/01-home.png)
+
+![Voice: microphone, live voice, spoken replies](docs/pages/02-voice.png)
+
+![Control: apps, when it asks, speed](docs/pages/03-control.png)
+
+![Control: your rules and limits](docs/pages/04-control-limits.png)
+
+![My Task: build a workflow](docs/pages/05-my-task.png)
+
+![My Task: choose when it runs](docs/pages/06-my-task-schedule.png)
+
+![Theme: privacy and steps](docs/pages/07-theme.png)
+
+![Environment: your own API keys](docs/pages/08-environment.png)
+
+![Shortcuts: keys that work in any app](docs/pages/09-shortcuts.png)
+
 ## Live
 With **Live** on (Settings › Agent), your voice and screen stream to OpenAI's `gpt-live-1.2` while the mic is on, and
 `gpt-6.1-terra` works in your apps. It opens the app you name while you are still talking. Needs an OpenAI key.
